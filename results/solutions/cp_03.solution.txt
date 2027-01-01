@@ -1,0 +1,5 @@
+# closest pair for cp_03.txt (n = 500)
+distance 0.0520557394
+point 21 (725.4362, 482.0929)
+point 449 (725.3938, 482.0627)
+verified True (brute force)

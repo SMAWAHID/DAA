@@ -1,0 +1,5 @@
+# closest pair for cp_08.txt (n = 20000)
+distance 0.0103754518
+point 284 (4527.9229, 2119.8127)
+point 7953 (4527.9127, 2119.8146)
+verified True (grid check)

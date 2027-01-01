@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.zip
+*.tar
+*.rar
+*.7z
+*.bin
+CLAUDE*.md
+.claude/
+.env
+.env.*
+# confidential work document
+**/*UNIFY*
+# copyrighted textbooks
+unrelated/*.pdf
